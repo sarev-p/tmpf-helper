@@ -1,0 +1,17 @@
+[package]
+name = "tmpf-helper"
+version = "0.1.0"
+edition = "2021"
+authors = ["Paige Brooks"]
+license = "MIT"
+description = "Create locked temporary files, run a command, and clean up."
+
+[dependencies]
+
+[lib]
+name = "tmpf_lib"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tmpf"
+path = "src/main.rs"
